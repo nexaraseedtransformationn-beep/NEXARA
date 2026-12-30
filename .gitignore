@@ -19,3 +19,11 @@ BACKUP/
 blockchain/l1/storage/*.json
 blockchain/l1/tests/*state*.json
 blockchain/l1/tests/*.json
+
+# NEXARA security: signing keys and generated build files
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.idsig
+/android-ime/build/
