@@ -1,0 +1,2 @@
+47a83fb4494b7541e1edd59e84ba3e279429bf96d3057886b800e233a7bad93f  tools/name_engine/output/nne_v0.1_candidates.csv
+da869ebed99282ffeda4c0e7a31d34e70db52e59c6c9ab37490910b2f105d69d  tools/name_engine/output/nne_v0.1_top100.csv

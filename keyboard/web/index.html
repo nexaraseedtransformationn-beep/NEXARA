@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXARA Keyboard</title>
+<style>
+@font-face {
+  font-family: NEXARA;
+  src: url("../../font_build/android/NEXARA-Regular.ttf");
+}
+body {
+  margin: 0;
+  padding: 16px;
+  background: #111827;
+  color: white;
+  font-family: sans-serif;
+}
+h2 { text-align: center; }
+#output {
+  width: 100%;
+  min-height: 90px;
+  box-sizing: border-box;
+  background: #1f2937;
+  color: white;
+  border: 1px solid #64748b;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 24px;
+  font-family: NEXARA, sans-serif;
+}
+#categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 14px 0;
+}
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px;
+  background: #374151;
+  color: white;
+  font-size: 14px;
+}
+#keys {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 7px;
+}
+.key {
+  min-height: 58px;
+  font-family: NEXARA, sans-serif;
+  font-size: 28px;
+  background: #263449;
+}
+.key:active { background: #2563eb; }
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.actions button { flex: 1; }
+</style>
+</head>
+<body>
+<h2>NEXARA KEYBOARD</h2>
+
+<textarea id="output" placeholder="Hasil ketikan NEXARA"></textarea>
+
+<div id="categories"></div>
+<div id="keys"></div>
+
+<div class="actions">
+  <button onclick="addText(' ')">SPASI</button>
+  <button onclick="removeLast()">HAPUS</button>
+  <button onclick="addText('\n')">ENTER</button>
+  <button onclick="copyText()">SALIN</button>
+</div>
+
+<script>
+let layout;
+let activeCategory = "uppercase";
+
+const output = document.getElementById("output");
+const categories = document.getElementById("categories");
+const keys = document.getElementById("keys");
+
+fetch("../keyboard_layout.json")
+.then(r => {
+  if (!r.ok) throw new Error("Data keyboard tidak ditemukan");
+  return r.json();
+})
+.then(data => {
+  layout = data;
+  renderCategories();
+  renderKeys();
+})
+.catch(error => {
+  keys.textContent = error.message;
+});
+
+function renderCategories() {
+  categories.innerHTML = "";
+
+  layout.categories.forEach(category => {
+    const button = document.createElement("button");
+    button.textContent = category.id.toUpperCase();
+    button.onclick = () => {
+      activeCategory = category.id;
+      renderKeys();
+    };
+    categories.appendChild(button);
+  });
+}
+
+function renderKeys() {
+  keys.innerHTML = "";
+
+  const category = layout.categories.find(
+    item => item.id === activeCategory
+  );
+
+  category.keys.forEach(item => {
+    const button = document.createElement("button");
+    button.className = "key";
+    button.textContent = item.glyph;
+    button.title = item.name + " — " + item.codepoint;
+    button.onclick = () => addText(item.glyph);
+    keys.appendChild(button);
+  });
+}
+
+function addText(value) {
+  const start = output.selectionStart;
+  const end = output.selectionEnd;
+
+  output.setRangeText(value, start, end, "end");
+  output.focus();
+}
+
+function removeLast() {
+  const start = output.selectionStart;
+  const end = output.selectionEnd;
+
+  if (start !== end) {
+    output.setRangeText("", start, end, "end");
+  } else if (start > 0) {
+    const text = output.value;
+    const before = Array.from(text.slice(0, start));
+    before.pop();
+    const remaining = before.join("") + text.slice(start);
+    output.value = remaining;
+    output.setSelectionRange(
+      before.join("").length,
+      before.join("").length
+    );
+  }
+
+  output.focus();
+}
+
+async function copyText() {
+  await navigator.clipboard.writeText(output.value);
+}
+</script>
+</body>
+</html>

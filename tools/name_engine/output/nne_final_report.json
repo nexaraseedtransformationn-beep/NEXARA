@@ -1,0 +1,14 @@
+{
+  "engine": "NNE-INTEGRATED-1.0-CANDIDATE",
+  "seed": "NEXARA|L2|TOKEN|FINAL",
+  "target": 10000,
+  "generated": 10000,
+  "unique": 10000,
+  "attempts": 10029,
+  "reproducibility_test": "PASS",
+  "top100_count": 100,
+  "generation_fingerprint": "63ccbc75c1dbee60c17bc3a6a9326ac94d32a2fa587663ac7359e0dcde9d3567",
+  "external_brand_domain_ticker_check": "NOT PERFORMED",
+  "language_validation": "NOT PERFORMED",
+  "release_status": "CANDIDATE - NOT FINAL RELEASE"
+}

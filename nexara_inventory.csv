@@ -1,0 +1,164 @@
+﻿id,category,name,pronunciation,function,codepoint,svg_file
+NX-A01U,uppercase,Azhé,a,Letter A uppercase,U+E000,glyphs/NX-A01U.svg
+NX-A02U,uppercase,Béru,b,Letter B uppercase,U+E001,glyphs/NX-A02U.svg
+NX-A03U,uppercase,Cëtha,ts,Letter C uppercase,U+E002,glyphs/NX-A03U.svg
+NX-A04U,uppercase,Dhoré,d,Letter D uppercase,U+E003,glyphs/NX-A04U.svg
+NX-A05U,uppercase,Évra,e,Letter E uppercase,U+E004,glyphs/NX-A05U.svg
+NX-A06U,uppercase,Fhanu,f,Letter F uppercase,U+E005,glyphs/NX-A06U.svg
+NX-A07U,uppercase,Ghyra,g,Letter G uppercase,U+E006,glyphs/NX-A07U.svg
+NX-A08U,uppercase,Hëlun,h,Letter H uppercase,U+E007,glyphs/NX-A08U.svg
+NX-A09U,uppercase,Ïsha,i,Letter I uppercase,U+E008,glyphs/NX-A09U.svg
+NX-A10U,uppercase,Jhora,j,Letter J uppercase,U+E009,glyphs/NX-A10U.svg
+NX-A11U,uppercase,Khyen,k,Letter K uppercase,U+E00A,glyphs/NX-A11U.svg
+NX-A12U,uppercase,Lhéra,l,Letter L uppercase,U+E00B,glyphs/NX-A12U.svg
+NX-A13U,uppercase,Mëvon,m,Letter M uppercase,U+E00C,glyphs/NX-A13U.svg
+NX-A14U,uppercase,Nhyra,n,Letter N uppercase,U+E00D,glyphs/NX-A14U.svg
+NX-A15U,uppercase,Ôzha,o,Letter O uppercase,U+E00E,glyphs/NX-A15U.svg
+NX-A16U,uppercase,Pheru,p,Letter P uppercase,U+E00F,glyphs/NX-A16U.svg
+NX-A17U,uppercase,Qhëra,q,Letter Q uppercase,U+E010,glyphs/NX-A17U.svg
+NX-A18U,uppercase,Rhyen,r,Letter R uppercase,U+E011,glyphs/NX-A18U.svg
+NX-A19U,uppercase,Sëvan,s,Letter S uppercase,U+E012,glyphs/NX-A19U.svg
+NX-A20U,uppercase,Thora,t,Letter T uppercase,U+E013,glyphs/NX-A20U.svg
+NX-A21U,uppercase,Üvén,u,Letter U uppercase,U+E014,glyphs/NX-A21U.svg
+NX-A22U,uppercase,Vhëra,v,Letter V uppercase,U+E015,glyphs/NX-A22U.svg
+NX-A23U,uppercase,Wësha,w,Letter W uppercase,U+E016,glyphs/NX-A23U.svg
+NX-A24U,uppercase,Xhëra,sh,Letter X uppercase,U+E017,glyphs/NX-A24U.svg
+NX-A25U,uppercase,Yhuna,y,Letter Y uppercase,U+E018,glyphs/NX-A25U.svg
+NX-A26U,uppercase,Zhëra,zh,Letter Z uppercase,U+E019,glyphs/NX-A26U.svg
+NX-A01L,lowercase,azhé,a,Letter A lowercase,U+E01A,glyphs/NX-A01L.svg
+NX-A02L,lowercase,béru,b,Letter B lowercase,U+E01B,glyphs/NX-A02L.svg
+NX-A03L,lowercase,cëtha,ts,Letter C lowercase,U+E01C,glyphs/NX-A03L.svg
+NX-A04L,lowercase,dhoré,d,Letter D lowercase,U+E01D,glyphs/NX-A04L.svg
+NX-A05L,lowercase,évra,e,Letter E lowercase,U+E01E,glyphs/NX-A05L.svg
+NX-A06L,lowercase,fhanu,f,Letter F lowercase,U+E01F,glyphs/NX-A06L.svg
+NX-A07L,lowercase,ghyra,g,Letter G lowercase,U+E020,glyphs/NX-A07L.svg
+NX-A08L,lowercase,hëlun,h,Letter H lowercase,U+E021,glyphs/NX-A08L.svg
+NX-A09L,lowercase,ïsha,i,Letter I lowercase,U+E022,glyphs/NX-A09L.svg
+NX-A10L,lowercase,jhora,j,Letter J lowercase,U+E023,glyphs/NX-A10L.svg
+NX-A11L,lowercase,khyen,k,Letter K lowercase,U+E024,glyphs/NX-A11L.svg
+NX-A12L,lowercase,lhéra,l,Letter L lowercase,U+E025,glyphs/NX-A12L.svg
+NX-A13L,lowercase,mëvon,m,Letter M lowercase,U+E026,glyphs/NX-A13L.svg
+NX-A14L,lowercase,nhyra,n,Letter N lowercase,U+E027,glyphs/NX-A14L.svg
+NX-A15L,lowercase,ôzha,o,Letter O lowercase,U+E028,glyphs/NX-A15L.svg
+NX-A16L,lowercase,pheru,p,Letter P lowercase,U+E029,glyphs/NX-A16L.svg
+NX-A17L,lowercase,qhëra,q,Letter Q lowercase,U+E02A,glyphs/NX-A17L.svg
+NX-A18L,lowercase,rhyen,r,Letter R lowercase,U+E02B,glyphs/NX-A18L.svg
+NX-A19L,lowercase,sëvan,s,Letter S lowercase,U+E02C,glyphs/NX-A19L.svg
+NX-A20L,lowercase,thora,t,Letter T lowercase,U+E02D,glyphs/NX-A20L.svg
+NX-A21L,lowercase,üvén,u,Letter U lowercase,U+E02E,glyphs/NX-A21L.svg
+NX-A22L,lowercase,vhëra,v,Letter V lowercase,U+E02F,glyphs/NX-A22L.svg
+NX-A23L,lowercase,wësha,w,Letter W lowercase,U+E030,glyphs/NX-A23L.svg
+NX-A24L,lowercase,xhëra,sh,Letter X lowercase,U+E031,glyphs/NX-A24L.svg
+NX-A25L,lowercase,yhuna,y,Letter Y lowercase,U+E032,glyphs/NX-A25L.svg
+NX-A26L,lowercase,zhëra,zh,Letter Z lowercase,U+E033,glyphs/NX-A26L.svg
+NX-D00,digit,Oru,oru,Decimal digit 0,U+E034,glyphs/NX-D00.svg
+NX-D01,digit,Ekh,ekh,Decimal digit 1,U+E035,glyphs/NX-D01.svg
+NX-D02,digit,Vae,vae,Decimal digit 2,U+E036,glyphs/NX-D02.svg
+NX-D03,digit,Thun,thun,Decimal digit 3,U+E037,glyphs/NX-D03.svg
+NX-D04,digit,Qor,qor,Decimal digit 4,U+E038,glyphs/NX-D04.svg
+NX-D05,digit,Zhei,zhei,Decimal digit 5,U+E039,glyphs/NX-D05.svg
+NX-D06,digit,Mhur,mhur,Decimal digit 6,U+E03A,glyphs/NX-D06.svg
+NX-D07,digit,Kae,kae,Decimal digit 7,U+E03B,glyphs/NX-D07.svg
+NX-D08,digit,Yorn,yorn,Decimal digit 8,U+E03C,glyphs/NX-D08.svg
+NX-D09,digit,Dhei,dhei,Decimal digit 9,U+E03D,glyphs/NX-D09.svg
+NX-P01,punctuation,Arel,arel,statement_end,U+E03E,glyphs/NX-P01.svg
+NX-P02,punctuation,Borel,borel,section_separator,U+E03F,glyphs/NX-P02.svg
+NX-P03,punctuation,Cevan,cevan,sentence_joiner,U+E040,glyphs/NX-P03.svg
+NX-P04,punctuation,Durel,durel,group_open,U+E041,glyphs/NX-P04.svg
+NX-P05,punctuation,Eshar,eshar,group_close,U+E042,glyphs/NX-P05.svg
+NX-P06,punctuation,Farel,farel,question_mark,U+E043,glyphs/NX-P06.svg
+NX-P07,punctuation,Ghyel,ghyel,exclamation_mark,U+E044,glyphs/NX-P07.svg
+NX-P08,punctuation,Havor,havor,quote_open,U+E045,glyphs/NX-P08.svg
+NX-P09,punctuation,Irel,irel,quote_inner,U+E046,glyphs/NX-P09.svg
+NX-P10,punctuation,Javel,javel,list_separator,U+E047,glyphs/NX-P10.svg
+NX-P11,punctuation,Khor,khor,explanation,U+E048,glyphs/NX-P11.svg
+NX-P12,punctuation,Lharen,lharen,addition_marker,U+E049,glyphs/NX-P12.svg
+NX-P13,punctuation,Murel,murel,pause,U+E04A,glyphs/NX-P13.svg
+NX-P14,punctuation,Navel,navel,ellipsis,U+E04B,glyphs/NX-P14.svg
+NX-P15,punctuation,Oshen,oshen,note_marker,U+E04C,glyphs/NX-P15.svg
+NX-P16,punctuation,Phael,phael,reference_marker,U+E04D,glyphs/NX-P16.svg
+NX-P17,punctuation,Qorel,qorel,block_open,U+E04E,glyphs/NX-P17.svg
+NX-P18,punctuation,Ravel,ravel,block_close,U+E04F,glyphs/NX-P18.svg
+NX-P19,punctuation,Soren,soren,repeat_marker,U+E050,glyphs/NX-P19.svg
+NX-P20,punctuation,Thavel,thavel,paragraph_break,U+E051,glyphs/NX-P20.svg
+NX-M01,mathematics,Arkon,arkon,add,U+E052,glyphs/NX-M01.svg
+NX-M02,mathematics,Bheron,bheron,subtract,U+E053,glyphs/NX-M02.svg
+NX-M03,mathematics,Clyra,clyra,multiply,U+E054,glyphs/NX-M03.svg
+NX-M04,mathematics,Draxen,draxen,divide,U+E055,glyphs/NX-M04.svg
+NX-M05,mathematics,Ekhora,ekhora,power,U+E056,glyphs/NX-M05.svg
+NX-M06,mathematics,Fhoryn,fhoryn,square_root,U+E057,glyphs/NX-M06.svg
+NX-M07,mathematics,Ghalen,ghalen,modulo,U+E058,glyphs/NX-M07.svg
+NX-M08,mathematics,Hyrak,hyrak,equal,U+E059,glyphs/NX-M08.svg
+NX-M09,mathematics,Izhon,izhon,not_equal,U+E05A,glyphs/NX-M09.svg
+NX-M10,mathematics,Jharon,jharon,greater_than,U+E05B,glyphs/NX-M10.svg
+NX-M11,mathematics,Khevon,khevon,less_than,U+E05C,glyphs/NX-M11.svg
+NX-M12,mathematics,Loryn,loryn,greater_or_equal,U+E05D,glyphs/NX-M12.svg
+NX-M13,mathematics,Mhekar,mhekar,less_or_equal,U+E05E,glyphs/NX-M13.svg
+NX-M14,mathematics,Nhyvon,nhyvon,percent,U+E05F,glyphs/NX-M14.svg
+NX-M15,mathematics,Oryth,oryth,absolute,U+E060,glyphs/NX-M15.svg
+NX-M16,mathematics,Phekar,phekar,round,U+E061,glyphs/NX-M16.svg
+NX-M17,mathematics,Qhoryn,qhoryn,logarithm,U+E062,glyphs/NX-M17.svg
+NX-M18,mathematics,Rhykar,rhykar,exponential,U+E063,glyphs/NX-M18.svg
+NX-M19,mathematics,Savor,savor,numeric_negation,U+E064,glyphs/NX-M19.svg
+NX-M20,mathematics,Thoryn,thoryn,range,U+E065,glyphs/NX-M20.svg
+NX-L01,logic,Azhor,azhor,true,U+E066,glyphs/NX-L01.svg
+NX-L02,logic,Bheza,bheza,false,U+E067,glyphs/NX-L02.svg
+NX-L03,logic,Ceryn,ceryn,and,U+E068,glyphs/NX-L03.svg
+NX-L04,logic,Dhyra,dhyra,or,U+E069,glyphs/NX-L04.svg
+NX-L05,logic,Ezhon,ezhon,not,U+E06A,glyphs/NX-L05.svg
+NX-L06,logic,Fheryn,fheryn,xor,U+E06B,glyphs/NX-L06.svg
+NX-L07,logic,Ghyvon,ghyvon,nand,U+E06C,glyphs/NX-L07.svg
+NX-L08,logic,Heryth,heryth,nor,U+E06D,glyphs/NX-L08.svg
+NX-L09,logic,Izhara,izhara,xnor,U+E06E,glyphs/NX-L09.svg
+NX-L10,logic,Jhevon,jhevon,implies,U+E06F,glyphs/NX-L10.svg
+NX-L11,logic,Khyrel,khyrel,iff,U+E070,glyphs/NX-L11.svg
+NX-L12,logic,Lhevar,lhevar,condition,U+E071,glyphs/NX-L12.svg
+NX-L13,logic,Mhyron,mhyron,if,U+E072,glyphs/NX-L13.svg
+NX-L14,logic,Nhekar,nhekar,else,U+E073,glyphs/NX-L14.svg
+NX-L15,logic,Ozhyr,ozhyr,exists,U+E074,glyphs/NX-L15.svg
+NX-L16,logic,Phezon,phezon,forall,U+E075,glyphs/NX-L16.svg
+NX-L17,logic,Qhyra,qhyra,none,U+E076,glyphs/NX-L17.svg
+NX-L18,logic,Rhezar,rhezar,belongs_to,U+E077,glyphs/NX-L18.svg
+NX-L19,logic,Shevon,shevon,not_belongs_to,U+E078,glyphs/NX-L19.svg
+NX-L20,logic,Thyzar,thyzar,logical_equivalence,U+E079,glyphs/NX-L20.svg
+NX-C01,programming,Azhora,azhora,declare_variable,U+E07A,glyphs/NX-C01.svg
+NX-C02,programming,Bhyron,bhyron,declare_constant,U+E07B,glyphs/NX-C02.svg
+NX-C03,programming,Cevora,cevora,function_declare,U+E07C,glyphs/NX-C03.svg
+NX-C04,programming,Dhyzel,dhyzel,function_call,U+E07D,glyphs/NX-C04.svg
+NX-C05,programming,Eshora,eshora,return,U+E07E,glyphs/NX-C05.svg
+NX-C06,programming,Fhyron,fhyron,loop,U+E07F,glyphs/NX-C06.svg
+NX-C07,programming,Ghezar,ghezar,break,U+E080,glyphs/NX-C07.svg
+NX-C08,programming,Horyn,horyn,branch,U+E081,glyphs/NX-C08.svg
+NX-C09,programming,Iveron,iveron,alternative,U+E082,glyphs/NX-C09.svg
+NX-C10,programming,Jhyra,jhyra,block_open,U+E083,glyphs/NX-C10.svg
+NX-C11,programming,Khezon,khezon,block_close,U+E084,glyphs/NX-C11.svg
+NX-C12,programming,Lhyven,lhyven,type_declare,U+E085,glyphs/NX-C12.svg
+NX-C13,programming,Mhoran,mhoran,object_declare,U+E086,glyphs/NX-C13.svg
+NX-C14,programming,Nhyzel,nhyzel,property_access,U+E087,glyphs/NX-C14.svg
+NX-C15,programming,Oryven,oryven,index_access,U+E088,glyphs/NX-C15.svg
+NX-C16,programming,Phevar,phevar,import,U+E089,glyphs/NX-C16.svg
+NX-C17,programming,Qharen,qharen,export,U+E08A,glyphs/NX-C17.svg
+NX-C18,programming,Rhyven,rhyven,inherit,U+E08B,glyphs/NX-C18.svg
+NX-C19,programming,Shezor,shezor,construct,U+E08C,glyphs/NX-C19.svg
+NX-C20,programming,Theryn,theryn,delete,U+E08D,glyphs/NX-C20.svg
+NX-C21,programming,Uzhara,uzhara,try,U+E08E,glyphs/NX-C21.svg
+NX-C22,programming,Vhezon,vhezon,catch,U+E08F,glyphs/NX-C22.svg
+NX-C23,programming,Woryn,woryn,data_operation,U+E090,glyphs/NX-C23.svg
+NX-C24,programming,Xhevar,xhevar,structure_declare,U+E091,glyphs/NX-C24.svg
+NX-C25,programming,Yhoran,yhoran,memory_access,U+E092,glyphs/NX-C25.svg
+NX-C26,programming,Zhevon,zhevon,input,U+E093,glyphs/NX-C26.svg
+NX-C27,programming,Avaron,avaron,output,U+E094,glyphs/NX-C27.svg
+NX-C28,programming,Bhyzel,bhyzel,task_schedule,U+E095,glyphs/NX-C28.svg
+NX-C29,programming,Czorin,czorin,async,U+E096,glyphs/NX-C29.svg
+NX-C30,programming,Dhyvon,dhyvon,synchronize,U+E097,glyphs/NX-C30.svg
+NX-E01,control,Ezhara,ezhara,program_start,U+E098,glyphs/NX-E01.svg
+NX-E02,control,Fhoran,fhoran,program_end,U+E099,glyphs/NX-E02.svg
+NX-E03,control,Ghyren,ghyren,pause,U+E09A,glyphs/NX-E03.svg
+NX-E04,control,Havoran,havoran,resume,U+E09B,glyphs/NX-E04.svg
+NX-E05,control,Iryzel,iryzel,stop,U+E09C,glyphs/NX-E05.svg
+NX-E06,control,Jhekar,jhekar,repeat,U+E09D,glyphs/NX-E06.svg
+NX-E07,control,Khoran,khoran,isolate,U+E09E,glyphs/NX-E07.svg
+NX-E08,control,Lhezon,lhezon,process_call,U+E09F,glyphs/NX-E08.svg
+NX-E09,control,Mhyzel,mhyzel,return_control,U+E0A0,glyphs/NX-E09.svg
+NX-E10,control,Nhoran,nhoran,status_check,U+E0A1,glyphs/NX-E10.svg
+NX-P21,punctuation,Veyrel,vey-rel,decimal_separator,U+E0A2,glyphs/NX-P21.svg

@@ -1,0 +1,1514 @@
+{
+  "name": "NEXARA Keyboard",
+  "version": "1.0",
+  "font": "../font_build/android/NEXARA-Regular.ttf",
+  "categories": [
+    {
+      "id": "uppercase",
+      "keys": [
+        {
+          "id": "NX-A01U",
+          "glyph": "",
+          "codepoint": "U+E000",
+          "name": "Azhé",
+          "latin_reference": "A",
+          "pronunciation": "a",
+          "function": "Letter A uppercase"
+        },
+        {
+          "id": "NX-A02U",
+          "glyph": "",
+          "codepoint": "U+E001",
+          "name": "Béru",
+          "latin_reference": "B",
+          "pronunciation": "b",
+          "function": "Letter B uppercase"
+        },
+        {
+          "id": "NX-A03U",
+          "glyph": "",
+          "codepoint": "U+E002",
+          "name": "Cëtha",
+          "latin_reference": "C",
+          "pronunciation": "ts",
+          "function": "Letter C uppercase"
+        },
+        {
+          "id": "NX-A04U",
+          "glyph": "",
+          "codepoint": "U+E003",
+          "name": "Dhoré",
+          "latin_reference": "D",
+          "pronunciation": "d",
+          "function": "Letter D uppercase"
+        },
+        {
+          "id": "NX-A05U",
+          "glyph": "",
+          "codepoint": "U+E004",
+          "name": "Évra",
+          "latin_reference": "E",
+          "pronunciation": "e",
+          "function": "Letter E uppercase"
+        },
+        {
+          "id": "NX-A06U",
+          "glyph": "",
+          "codepoint": "U+E005",
+          "name": "Fhanu",
+          "latin_reference": "F",
+          "pronunciation": "f",
+          "function": "Letter F uppercase"
+        },
+        {
+          "id": "NX-A07U",
+          "glyph": "",
+          "codepoint": "U+E006",
+          "name": "Ghyra",
+          "latin_reference": "G",
+          "pronunciation": "g",
+          "function": "Letter G uppercase"
+        },
+        {
+          "id": "NX-A08U",
+          "glyph": "",
+          "codepoint": "U+E007",
+          "name": "Hëlun",
+          "latin_reference": "H",
+          "pronunciation": "h",
+          "function": "Letter H uppercase"
+        },
+        {
+          "id": "NX-A09U",
+          "glyph": "",
+          "codepoint": "U+E008",
+          "name": "Ïsha",
+          "latin_reference": "I",
+          "pronunciation": "i",
+          "function": "Letter I uppercase"
+        },
+        {
+          "id": "NX-A10U",
+          "glyph": "",
+          "codepoint": "U+E009",
+          "name": "Jhora",
+          "latin_reference": "J",
+          "pronunciation": "j",
+          "function": "Letter J uppercase"
+        },
+        {
+          "id": "NX-A11U",
+          "glyph": "",
+          "codepoint": "U+E00A",
+          "name": "Khyen",
+          "latin_reference": "K",
+          "pronunciation": "k",
+          "function": "Letter K uppercase"
+        },
+        {
+          "id": "NX-A12U",
+          "glyph": "",
+          "codepoint": "U+E00B",
+          "name": "Lhéra",
+          "latin_reference": "L",
+          "pronunciation": "l",
+          "function": "Letter L uppercase"
+        },
+        {
+          "id": "NX-A13U",
+          "glyph": "",
+          "codepoint": "U+E00C",
+          "name": "Mëvon",
+          "latin_reference": "M",
+          "pronunciation": "m",
+          "function": "Letter M uppercase"
+        },
+        {
+          "id": "NX-A14U",
+          "glyph": "",
+          "codepoint": "U+E00D",
+          "name": "Nhyra",
+          "latin_reference": "N",
+          "pronunciation": "n",
+          "function": "Letter N uppercase"
+        },
+        {
+          "id": "NX-A15U",
+          "glyph": "",
+          "codepoint": "U+E00E",
+          "name": "Ôzha",
+          "latin_reference": "O",
+          "pronunciation": "o",
+          "function": "Letter O uppercase"
+        },
+        {
+          "id": "NX-A16U",
+          "glyph": "",
+          "codepoint": "U+E00F",
+          "name": "Pheru",
+          "latin_reference": "P",
+          "pronunciation": "p",
+          "function": "Letter P uppercase"
+        },
+        {
+          "id": "NX-A17U",
+          "glyph": "",
+          "codepoint": "U+E010",
+          "name": "Qhëra",
+          "latin_reference": "Q",
+          "pronunciation": "q",
+          "function": "Letter Q uppercase"
+        },
+        {
+          "id": "NX-A18U",
+          "glyph": "",
+          "codepoint": "U+E011",
+          "name": "Rhyen",
+          "latin_reference": "R",
+          "pronunciation": "r",
+          "function": "Letter R uppercase"
+        },
+        {
+          "id": "NX-A19U",
+          "glyph": "",
+          "codepoint": "U+E012",
+          "name": "Sëvan",
+          "latin_reference": "S",
+          "pronunciation": "s",
+          "function": "Letter S uppercase"
+        },
+        {
+          "id": "NX-A20U",
+          "glyph": "",
+          "codepoint": "U+E013",
+          "name": "Thora",
+          "latin_reference": "T",
+          "pronunciation": "t",
+          "function": "Letter T uppercase"
+        },
+        {
+          "id": "NX-A21U",
+          "glyph": "",
+          "codepoint": "U+E014",
+          "name": "Üvén",
+          "latin_reference": "U",
+          "pronunciation": "u",
+          "function": "Letter U uppercase"
+        },
+        {
+          "id": "NX-A22U",
+          "glyph": "",
+          "codepoint": "U+E015",
+          "name": "Vhëra",
+          "latin_reference": "V",
+          "pronunciation": "v",
+          "function": "Letter V uppercase"
+        },
+        {
+          "id": "NX-A23U",
+          "glyph": "",
+          "codepoint": "U+E016",
+          "name": "Wësha",
+          "latin_reference": "W",
+          "pronunciation": "w",
+          "function": "Letter W uppercase"
+        },
+        {
+          "id": "NX-A24U",
+          "glyph": "",
+          "codepoint": "U+E017",
+          "name": "Xhëra",
+          "latin_reference": "X",
+          "pronunciation": "sh",
+          "function": "Letter X uppercase"
+        },
+        {
+          "id": "NX-A25U",
+          "glyph": "",
+          "codepoint": "U+E018",
+          "name": "Yhuna",
+          "latin_reference": "Y",
+          "pronunciation": "y",
+          "function": "Letter Y uppercase"
+        },
+        {
+          "id": "NX-A26U",
+          "glyph": "",
+          "codepoint": "U+E019",
+          "name": "Zhëra",
+          "latin_reference": "Z",
+          "pronunciation": "zh",
+          "function": "Letter Z uppercase"
+        }
+      ]
+    },
+    {
+      "id": "lowercase",
+      "keys": [
+        {
+          "id": "NX-A01L",
+          "glyph": "",
+          "codepoint": "U+E01A",
+          "name": "azhé",
+          "latin_reference": "a",
+          "pronunciation": "a",
+          "function": "Letter A lowercase"
+        },
+        {
+          "id": "NX-A02L",
+          "glyph": "",
+          "codepoint": "U+E01B",
+          "name": "béru",
+          "latin_reference": "b",
+          "pronunciation": "b",
+          "function": "Letter B lowercase"
+        },
+        {
+          "id": "NX-A03L",
+          "glyph": "",
+          "codepoint": "U+E01C",
+          "name": "cëtha",
+          "latin_reference": "c",
+          "pronunciation": "ts",
+          "function": "Letter C lowercase"
+        },
+        {
+          "id": "NX-A04L",
+          "glyph": "",
+          "codepoint": "U+E01D",
+          "name": "dhoré",
+          "latin_reference": "d",
+          "pronunciation": "d",
+          "function": "Letter D lowercase"
+        },
+        {
+          "id": "NX-A05L",
+          "glyph": "",
+          "codepoint": "U+E01E",
+          "name": "évra",
+          "latin_reference": "e",
+          "pronunciation": "e",
+          "function": "Letter E lowercase"
+        },
+        {
+          "id": "NX-A06L",
+          "glyph": "",
+          "codepoint": "U+E01F",
+          "name": "fhanu",
+          "latin_reference": "f",
+          "pronunciation": "f",
+          "function": "Letter F lowercase"
+        },
+        {
+          "id": "NX-A07L",
+          "glyph": "",
+          "codepoint": "U+E020",
+          "name": "ghyra",
+          "latin_reference": "g",
+          "pronunciation": "g",
+          "function": "Letter G lowercase"
+        },
+        {
+          "id": "NX-A08L",
+          "glyph": "",
+          "codepoint": "U+E021",
+          "name": "hëlun",
+          "latin_reference": "h",
+          "pronunciation": "h",
+          "function": "Letter H lowercase"
+        },
+        {
+          "id": "NX-A09L",
+          "glyph": "",
+          "codepoint": "U+E022",
+          "name": "ïsha",
+          "latin_reference": "i",
+          "pronunciation": "i",
+          "function": "Letter I lowercase"
+        },
+        {
+          "id": "NX-A10L",
+          "glyph": "",
+          "codepoint": "U+E023",
+          "name": "jhora",
+          "latin_reference": "j",
+          "pronunciation": "j",
+          "function": "Letter J lowercase"
+        },
+        {
+          "id": "NX-A11L",
+          "glyph": "",
+          "codepoint": "U+E024",
+          "name": "khyen",
+          "latin_reference": "k",
+          "pronunciation": "k",
+          "function": "Letter K lowercase"
+        },
+        {
+          "id": "NX-A12L",
+          "glyph": "",
+          "codepoint": "U+E025",
+          "name": "lhéra",
+          "latin_reference": "l",
+          "pronunciation": "l",
+          "function": "Letter L lowercase"
+        },
+        {
+          "id": "NX-A13L",
+          "glyph": "",
+          "codepoint": "U+E026",
+          "name": "mëvon",
+          "latin_reference": "m",
+          "pronunciation": "m",
+          "function": "Letter M lowercase"
+        },
+        {
+          "id": "NX-A14L",
+          "glyph": "",
+          "codepoint": "U+E027",
+          "name": "nhyra",
+          "latin_reference": "n",
+          "pronunciation": "n",
+          "function": "Letter N lowercase"
+        },
+        {
+          "id": "NX-A15L",
+          "glyph": "",
+          "codepoint": "U+E028",
+          "name": "ôzha",
+          "latin_reference": "o",
+          "pronunciation": "o",
+          "function": "Letter O lowercase"
+        },
+        {
+          "id": "NX-A16L",
+          "glyph": "",
+          "codepoint": "U+E029",
+          "name": "pheru",
+          "latin_reference": "p",
+          "pronunciation": "p",
+          "function": "Letter P lowercase"
+        },
+        {
+          "id": "NX-A17L",
+          "glyph": "",
+          "codepoint": "U+E02A",
+          "name": "qhëra",
+          "latin_reference": "q",
+          "pronunciation": "q",
+          "function": "Letter Q lowercase"
+        },
+        {
+          "id": "NX-A18L",
+          "glyph": "",
+          "codepoint": "U+E02B",
+          "name": "rhyen",
+          "latin_reference": "r",
+          "pronunciation": "r",
+          "function": "Letter R lowercase"
+        },
+        {
+          "id": "NX-A19L",
+          "glyph": "",
+          "codepoint": "U+E02C",
+          "name": "sëvan",
+          "latin_reference": "s",
+          "pronunciation": "s",
+          "function": "Letter S lowercase"
+        },
+        {
+          "id": "NX-A20L",
+          "glyph": "",
+          "codepoint": "U+E02D",
+          "name": "thora",
+          "latin_reference": "t",
+          "pronunciation": "t",
+          "function": "Letter T lowercase"
+        },
+        {
+          "id": "NX-A21L",
+          "glyph": "",
+          "codepoint": "U+E02E",
+          "name": "üvén",
+          "latin_reference": "u",
+          "pronunciation": "u",
+          "function": "Letter U lowercase"
+        },
+        {
+          "id": "NX-A22L",
+          "glyph": "",
+          "codepoint": "U+E02F",
+          "name": "vhëra",
+          "latin_reference": "v",
+          "pronunciation": "v",
+          "function": "Letter V lowercase"
+        },
+        {
+          "id": "NX-A23L",
+          "glyph": "",
+          "codepoint": "U+E030",
+          "name": "wësha",
+          "latin_reference": "w",
+          "pronunciation": "w",
+          "function": "Letter W lowercase"
+        },
+        {
+          "id": "NX-A24L",
+          "glyph": "",
+          "codepoint": "U+E031",
+          "name": "xhëra",
+          "latin_reference": "x",
+          "pronunciation": "sh",
+          "function": "Letter X lowercase"
+        },
+        {
+          "id": "NX-A25L",
+          "glyph": "",
+          "codepoint": "U+E032",
+          "name": "yhuna",
+          "latin_reference": "y",
+          "pronunciation": "y",
+          "function": "Letter Y lowercase"
+        },
+        {
+          "id": "NX-A26L",
+          "glyph": "",
+          "codepoint": "U+E033",
+          "name": "zhëra",
+          "latin_reference": "z",
+          "pronunciation": "zh",
+          "function": "Letter Z lowercase"
+        }
+      ]
+    },
+    {
+      "id": "digit",
+      "keys": [
+        {
+          "id": "NX-D00",
+          "glyph": "",
+          "codepoint": "U+E034",
+          "name": "Oru",
+          "latin_reference": "0",
+          "pronunciation": "oru",
+          "function": "Decimal digit 0"
+        },
+        {
+          "id": "NX-D01",
+          "glyph": "",
+          "codepoint": "U+E035",
+          "name": "Ekh",
+          "latin_reference": "1",
+          "pronunciation": "ekh",
+          "function": "Decimal digit 1"
+        },
+        {
+          "id": "NX-D02",
+          "glyph": "",
+          "codepoint": "U+E036",
+          "name": "Vae",
+          "latin_reference": "2",
+          "pronunciation": "vae",
+          "function": "Decimal digit 2"
+        },
+        {
+          "id": "NX-D03",
+          "glyph": "",
+          "codepoint": "U+E037",
+          "name": "Thun",
+          "latin_reference": "3",
+          "pronunciation": "thun",
+          "function": "Decimal digit 3"
+        },
+        {
+          "id": "NX-D04",
+          "glyph": "",
+          "codepoint": "U+E038",
+          "name": "Qor",
+          "latin_reference": "4",
+          "pronunciation": "qor",
+          "function": "Decimal digit 4"
+        },
+        {
+          "id": "NX-D05",
+          "glyph": "",
+          "codepoint": "U+E039",
+          "name": "Zhei",
+          "latin_reference": "5",
+          "pronunciation": "zhei",
+          "function": "Decimal digit 5"
+        },
+        {
+          "id": "NX-D06",
+          "glyph": "",
+          "codepoint": "U+E03A",
+          "name": "Mhur",
+          "latin_reference": "6",
+          "pronunciation": "mhur",
+          "function": "Decimal digit 6"
+        },
+        {
+          "id": "NX-D07",
+          "glyph": "",
+          "codepoint": "U+E03B",
+          "name": "Kae",
+          "latin_reference": "7",
+          "pronunciation": "kae",
+          "function": "Decimal digit 7"
+        },
+        {
+          "id": "NX-D08",
+          "glyph": "",
+          "codepoint": "U+E03C",
+          "name": "Yorn",
+          "latin_reference": "8",
+          "pronunciation": "yorn",
+          "function": "Decimal digit 8"
+        },
+        {
+          "id": "NX-D09",
+          "glyph": "",
+          "codepoint": "U+E03D",
+          "name": "Dhei",
+          "latin_reference": "9",
+          "pronunciation": "dhei",
+          "function": "Decimal digit 9"
+        }
+      ]
+    },
+    {
+      "id": "punctuation",
+      "keys": [
+        {
+          "id": "NX-P01",
+          "glyph": "",
+          "codepoint": "U+E03E",
+          "name": "Arel",
+          "latin_reference": "",
+          "pronunciation": "arel",
+          "function": "statement_end"
+        },
+        {
+          "id": "NX-P02",
+          "glyph": "",
+          "codepoint": "U+E03F",
+          "name": "Borel",
+          "latin_reference": "",
+          "pronunciation": "borel",
+          "function": "section_separator"
+        },
+        {
+          "id": "NX-P03",
+          "glyph": "",
+          "codepoint": "U+E040",
+          "name": "Cevan",
+          "latin_reference": "",
+          "pronunciation": "cevan",
+          "function": "sentence_joiner"
+        },
+        {
+          "id": "NX-P04",
+          "glyph": "",
+          "codepoint": "U+E041",
+          "name": "Durel",
+          "latin_reference": "",
+          "pronunciation": "durel",
+          "function": "group_open"
+        },
+        {
+          "id": "NX-P05",
+          "glyph": "",
+          "codepoint": "U+E042",
+          "name": "Eshar",
+          "latin_reference": "",
+          "pronunciation": "eshar",
+          "function": "group_close"
+        },
+        {
+          "id": "NX-P06",
+          "glyph": "",
+          "codepoint": "U+E043",
+          "name": "Farel",
+          "latin_reference": "",
+          "pronunciation": "farel",
+          "function": "question_mark"
+        },
+        {
+          "id": "NX-P07",
+          "glyph": "",
+          "codepoint": "U+E044",
+          "name": "Ghyel",
+          "latin_reference": "",
+          "pronunciation": "ghyel",
+          "function": "exclamation_mark"
+        },
+        {
+          "id": "NX-P08",
+          "glyph": "",
+          "codepoint": "U+E045",
+          "name": "Havor",
+          "latin_reference": "",
+          "pronunciation": "havor",
+          "function": "quote_open"
+        },
+        {
+          "id": "NX-P09",
+          "glyph": "",
+          "codepoint": "U+E046",
+          "name": "Irel",
+          "latin_reference": "",
+          "pronunciation": "irel",
+          "function": "quote_inner"
+        },
+        {
+          "id": "NX-P10",
+          "glyph": "",
+          "codepoint": "U+E047",
+          "name": "Javel",
+          "latin_reference": "",
+          "pronunciation": "javel",
+          "function": "list_separator"
+        },
+        {
+          "id": "NX-P11",
+          "glyph": "",
+          "codepoint": "U+E048",
+          "name": "Khor",
+          "latin_reference": "",
+          "pronunciation": "khor",
+          "function": "explanation"
+        },
+        {
+          "id": "NX-P12",
+          "glyph": "",
+          "codepoint": "U+E049",
+          "name": "Lharen",
+          "latin_reference": "",
+          "pronunciation": "lharen",
+          "function": "addition_marker"
+        },
+        {
+          "id": "NX-P13",
+          "glyph": "",
+          "codepoint": "U+E04A",
+          "name": "Murel",
+          "latin_reference": "",
+          "pronunciation": "murel",
+          "function": "pause"
+        },
+        {
+          "id": "NX-P14",
+          "glyph": "",
+          "codepoint": "U+E04B",
+          "name": "Navel",
+          "latin_reference": "",
+          "pronunciation": "navel",
+          "function": "ellipsis"
+        },
+        {
+          "id": "NX-P15",
+          "glyph": "",
+          "codepoint": "U+E04C",
+          "name": "Oshen",
+          "latin_reference": "",
+          "pronunciation": "oshen",
+          "function": "note_marker"
+        },
+        {
+          "id": "NX-P16",
+          "glyph": "",
+          "codepoint": "U+E04D",
+          "name": "Phael",
+          "latin_reference": "",
+          "pronunciation": "phael",
+          "function": "reference_marker"
+        },
+        {
+          "id": "NX-P17",
+          "glyph": "",
+          "codepoint": "U+E04E",
+          "name": "Qorel",
+          "latin_reference": "",
+          "pronunciation": "qorel",
+          "function": "block_open"
+        },
+        {
+          "id": "NX-P18",
+          "glyph": "",
+          "codepoint": "U+E04F",
+          "name": "Ravel",
+          "latin_reference": "",
+          "pronunciation": "ravel",
+          "function": "block_close"
+        },
+        {
+          "id": "NX-P19",
+          "glyph": "",
+          "codepoint": "U+E050",
+          "name": "Soren",
+          "latin_reference": "",
+          "pronunciation": "soren",
+          "function": "repeat_marker"
+        },
+        {
+          "id": "NX-P20",
+          "glyph": "",
+          "codepoint": "U+E051",
+          "name": "Thavel",
+          "latin_reference": "",
+          "pronunciation": "thavel",
+          "function": "paragraph_break"
+        },
+        {
+          "id": "NX-P21",
+          "glyph": "",
+          "codepoint": "U+E0A2",
+          "name": "Veyrel",
+          "latin_reference": "",
+          "pronunciation": "vey-rel",
+          "function": "decimal_separator"
+        }
+      ]
+    },
+    {
+      "id": "mathematics",
+      "keys": [
+        {
+          "id": "NX-M01",
+          "glyph": "",
+          "codepoint": "U+E052",
+          "name": "Arkon",
+          "latin_reference": "",
+          "pronunciation": "arkon",
+          "function": "add"
+        },
+        {
+          "id": "NX-M02",
+          "glyph": "",
+          "codepoint": "U+E053",
+          "name": "Bheron",
+          "latin_reference": "",
+          "pronunciation": "bheron",
+          "function": "subtract"
+        },
+        {
+          "id": "NX-M03",
+          "glyph": "",
+          "codepoint": "U+E054",
+          "name": "Clyra",
+          "latin_reference": "",
+          "pronunciation": "clyra",
+          "function": "multiply"
+        },
+        {
+          "id": "NX-M04",
+          "glyph": "",
+          "codepoint": "U+E055",
+          "name": "Draxen",
+          "latin_reference": "",
+          "pronunciation": "draxen",
+          "function": "divide"
+        },
+        {
+          "id": "NX-M05",
+          "glyph": "",
+          "codepoint": "U+E056",
+          "name": "Ekhora",
+          "latin_reference": "",
+          "pronunciation": "ekhora",
+          "function": "power"
+        },
+        {
+          "id": "NX-M06",
+          "glyph": "",
+          "codepoint": "U+E057",
+          "name": "Fhoryn",
+          "latin_reference": "",
+          "pronunciation": "fhoryn",
+          "function": "square_root"
+        },
+        {
+          "id": "NX-M07",
+          "glyph": "",
+          "codepoint": "U+E058",
+          "name": "Ghalen",
+          "latin_reference": "",
+          "pronunciation": "ghalen",
+          "function": "modulo"
+        },
+        {
+          "id": "NX-M08",
+          "glyph": "",
+          "codepoint": "U+E059",
+          "name": "Hyrak",
+          "latin_reference": "",
+          "pronunciation": "hyrak",
+          "function": "equal"
+        },
+        {
+          "id": "NX-M09",
+          "glyph": "",
+          "codepoint": "U+E05A",
+          "name": "Izhon",
+          "latin_reference": "",
+          "pronunciation": "izhon",
+          "function": "not_equal"
+        },
+        {
+          "id": "NX-M10",
+          "glyph": "",
+          "codepoint": "U+E05B",
+          "name": "Jharon",
+          "latin_reference": "",
+          "pronunciation": "jharon",
+          "function": "greater_than"
+        },
+        {
+          "id": "NX-M11",
+          "glyph": "",
+          "codepoint": "U+E05C",
+          "name": "Khevon",
+          "latin_reference": "",
+          "pronunciation": "khevon",
+          "function": "less_than"
+        },
+        {
+          "id": "NX-M12",
+          "glyph": "",
+          "codepoint": "U+E05D",
+          "name": "Loryn",
+          "latin_reference": "",
+          "pronunciation": "loryn",
+          "function": "greater_or_equal"
+        },
+        {
+          "id": "NX-M13",
+          "glyph": "",
+          "codepoint": "U+E05E",
+          "name": "Mhekar",
+          "latin_reference": "",
+          "pronunciation": "mhekar",
+          "function": "less_or_equal"
+        },
+        {
+          "id": "NX-M14",
+          "glyph": "",
+          "codepoint": "U+E05F",
+          "name": "Nhyvon",
+          "latin_reference": "",
+          "pronunciation": "nhyvon",
+          "function": "percent"
+        },
+        {
+          "id": "NX-M15",
+          "glyph": "",
+          "codepoint": "U+E060",
+          "name": "Oryth",
+          "latin_reference": "",
+          "pronunciation": "oryth",
+          "function": "absolute"
+        },
+        {
+          "id": "NX-M16",
+          "glyph": "",
+          "codepoint": "U+E061",
+          "name": "Phekar",
+          "latin_reference": "",
+          "pronunciation": "phekar",
+          "function": "round"
+        },
+        {
+          "id": "NX-M17",
+          "glyph": "",
+          "codepoint": "U+E062",
+          "name": "Qhoryn",
+          "latin_reference": "",
+          "pronunciation": "qhoryn",
+          "function": "logarithm"
+        },
+        {
+          "id": "NX-M18",
+          "glyph": "",
+          "codepoint": "U+E063",
+          "name": "Rhykar",
+          "latin_reference": "",
+          "pronunciation": "rhykar",
+          "function": "exponential"
+        },
+        {
+          "id": "NX-M19",
+          "glyph": "",
+          "codepoint": "U+E064",
+          "name": "Savor",
+          "latin_reference": "",
+          "pronunciation": "savor",
+          "function": "numeric_negation"
+        },
+        {
+          "id": "NX-M20",
+          "glyph": "",
+          "codepoint": "U+E065",
+          "name": "Thoryn",
+          "latin_reference": "",
+          "pronunciation": "thoryn",
+          "function": "range"
+        }
+      ]
+    },
+    {
+      "id": "logic",
+      "keys": [
+        {
+          "id": "NX-L01",
+          "glyph": "",
+          "codepoint": "U+E066",
+          "name": "Azhor",
+          "latin_reference": "",
+          "pronunciation": "azhor",
+          "function": "true"
+        },
+        {
+          "id": "NX-L02",
+          "glyph": "",
+          "codepoint": "U+E067",
+          "name": "Bheza",
+          "latin_reference": "",
+          "pronunciation": "bheza",
+          "function": "false"
+        },
+        {
+          "id": "NX-L03",
+          "glyph": "",
+          "codepoint": "U+E068",
+          "name": "Ceryn",
+          "latin_reference": "",
+          "pronunciation": "ceryn",
+          "function": "and"
+        },
+        {
+          "id": "NX-L04",
+          "glyph": "",
+          "codepoint": "U+E069",
+          "name": "Dhyra",
+          "latin_reference": "",
+          "pronunciation": "dhyra",
+          "function": "or"
+        },
+        {
+          "id": "NX-L05",
+          "glyph": "",
+          "codepoint": "U+E06A",
+          "name": "Ezhon",
+          "latin_reference": "",
+          "pronunciation": "ezhon",
+          "function": "not"
+        },
+        {
+          "id": "NX-L06",
+          "glyph": "",
+          "codepoint": "U+E06B",
+          "name": "Fheryn",
+          "latin_reference": "",
+          "pronunciation": "fheryn",
+          "function": "xor"
+        },
+        {
+          "id": "NX-L07",
+          "glyph": "",
+          "codepoint": "U+E06C",
+          "name": "Ghyvon",
+          "latin_reference": "",
+          "pronunciation": "ghyvon",
+          "function": "nand"
+        },
+        {
+          "id": "NX-L08",
+          "glyph": "",
+          "codepoint": "U+E06D",
+          "name": "Heryth",
+          "latin_reference": "",
+          "pronunciation": "heryth",
+          "function": "nor"
+        },
+        {
+          "id": "NX-L09",
+          "glyph": "",
+          "codepoint": "U+E06E",
+          "name": "Izhara",
+          "latin_reference": "",
+          "pronunciation": "izhara",
+          "function": "xnor"
+        },
+        {
+          "id": "NX-L10",
+          "glyph": "",
+          "codepoint": "U+E06F",
+          "name": "Jhevon",
+          "latin_reference": "",
+          "pronunciation": "jhevon",
+          "function": "implies"
+        },
+        {
+          "id": "NX-L11",
+          "glyph": "",
+          "codepoint": "U+E070",
+          "name": "Khyrel",
+          "latin_reference": "",
+          "pronunciation": "khyrel",
+          "function": "iff"
+        },
+        {
+          "id": "NX-L12",
+          "glyph": "",
+          "codepoint": "U+E071",
+          "name": "Lhevar",
+          "latin_reference": "",
+          "pronunciation": "lhevar",
+          "function": "condition"
+        },
+        {
+          "id": "NX-L13",
+          "glyph": "",
+          "codepoint": "U+E072",
+          "name": "Mhyron",
+          "latin_reference": "",
+          "pronunciation": "mhyron",
+          "function": "if"
+        },
+        {
+          "id": "NX-L14",
+          "glyph": "",
+          "codepoint": "U+E073",
+          "name": "Nhekar",
+          "latin_reference": "",
+          "pronunciation": "nhekar",
+          "function": "else"
+        },
+        {
+          "id": "NX-L15",
+          "glyph": "",
+          "codepoint": "U+E074",
+          "name": "Ozhyr",
+          "latin_reference": "",
+          "pronunciation": "ozhyr",
+          "function": "exists"
+        },
+        {
+          "id": "NX-L16",
+          "glyph": "",
+          "codepoint": "U+E075",
+          "name": "Phezon",
+          "latin_reference": "",
+          "pronunciation": "phezon",
+          "function": "forall"
+        },
+        {
+          "id": "NX-L17",
+          "glyph": "",
+          "codepoint": "U+E076",
+          "name": "Qhyra",
+          "latin_reference": "",
+          "pronunciation": "qhyra",
+          "function": "none"
+        },
+        {
+          "id": "NX-L18",
+          "glyph": "",
+          "codepoint": "U+E077",
+          "name": "Rhezar",
+          "latin_reference": "",
+          "pronunciation": "rhezar",
+          "function": "belongs_to"
+        },
+        {
+          "id": "NX-L19",
+          "glyph": "",
+          "codepoint": "U+E078",
+          "name": "Shevon",
+          "latin_reference": "",
+          "pronunciation": "shevon",
+          "function": "not_belongs_to"
+        },
+        {
+          "id": "NX-L20",
+          "glyph": "",
+          "codepoint": "U+E079",
+          "name": "Thyzar",
+          "latin_reference": "",
+          "pronunciation": "thyzar",
+          "function": "logical_equivalence"
+        }
+      ]
+    },
+    {
+      "id": "programming",
+      "keys": [
+        {
+          "id": "NX-C01",
+          "glyph": "",
+          "codepoint": "U+E07A",
+          "name": "Azhora",
+          "latin_reference": "",
+          "pronunciation": "azhora",
+          "function": "declare_variable"
+        },
+        {
+          "id": "NX-C02",
+          "glyph": "",
+          "codepoint": "U+E07B",
+          "name": "Bhyron",
+          "latin_reference": "",
+          "pronunciation": "bhyron",
+          "function": "declare_constant"
+        },
+        {
+          "id": "NX-C03",
+          "glyph": "",
+          "codepoint": "U+E07C",
+          "name": "Cevora",
+          "latin_reference": "",
+          "pronunciation": "cevora",
+          "function": "function_declare"
+        },
+        {
+          "id": "NX-C04",
+          "glyph": "",
+          "codepoint": "U+E07D",
+          "name": "Dhyzel",
+          "latin_reference": "",
+          "pronunciation": "dhyzel",
+          "function": "function_call"
+        },
+        {
+          "id": "NX-C05",
+          "glyph": "",
+          "codepoint": "U+E07E",
+          "name": "Eshora",
+          "latin_reference": "",
+          "pronunciation": "eshora",
+          "function": "return"
+        },
+        {
+          "id": "NX-C06",
+          "glyph": "",
+          "codepoint": "U+E07F",
+          "name": "Fhyron",
+          "latin_reference": "",
+          "pronunciation": "fhyron",
+          "function": "loop"
+        },
+        {
+          "id": "NX-C07",
+          "glyph": "",
+          "codepoint": "U+E080",
+          "name": "Ghezar",
+          "latin_reference": "",
+          "pronunciation": "ghezar",
+          "function": "break"
+        },
+        {
+          "id": "NX-C08",
+          "glyph": "",
+          "codepoint": "U+E081",
+          "name": "Horyn",
+          "latin_reference": "",
+          "pronunciation": "horyn",
+          "function": "branch"
+        },
+        {
+          "id": "NX-C09",
+          "glyph": "",
+          "codepoint": "U+E082",
+          "name": "Iveron",
+          "latin_reference": "",
+          "pronunciation": "iveron",
+          "function": "alternative"
+        },
+        {
+          "id": "NX-C10",
+          "glyph": "",
+          "codepoint": "U+E083",
+          "name": "Jhyra",
+          "latin_reference": "",
+          "pronunciation": "jhyra",
+          "function": "block_open"
+        },
+        {
+          "id": "NX-C11",
+          "glyph": "",
+          "codepoint": "U+E084",
+          "name": "Khezon",
+          "latin_reference": "",
+          "pronunciation": "khezon",
+          "function": "block_close"
+        },
+        {
+          "id": "NX-C12",
+          "glyph": "",
+          "codepoint": "U+E085",
+          "name": "Lhyven",
+          "latin_reference": "",
+          "pronunciation": "lhyven",
+          "function": "type_declare"
+        },
+        {
+          "id": "NX-C13",
+          "glyph": "",
+          "codepoint": "U+E086",
+          "name": "Mhoran",
+          "latin_reference": "",
+          "pronunciation": "mhoran",
+          "function": "object_declare"
+        },
+        {
+          "id": "NX-C14",
+          "glyph": "",
+          "codepoint": "U+E087",
+          "name": "Nhyzel",
+          "latin_reference": "",
+          "pronunciation": "nhyzel",
+          "function": "property_access"
+        },
+        {
+          "id": "NX-C15",
+          "glyph": "",
+          "codepoint": "U+E088",
+          "name": "Oryven",
+          "latin_reference": "",
+          "pronunciation": "oryven",
+          "function": "index_access"
+        },
+        {
+          "id": "NX-C16",
+          "glyph": "",
+          "codepoint": "U+E089",
+          "name": "Phevar",
+          "latin_reference": "",
+          "pronunciation": "phevar",
+          "function": "import"
+        },
+        {
+          "id": "NX-C17",
+          "glyph": "",
+          "codepoint": "U+E08A",
+          "name": "Qharen",
+          "latin_reference": "",
+          "pronunciation": "qharen",
+          "function": "export"
+        },
+        {
+          "id": "NX-C18",
+          "glyph": "",
+          "codepoint": "U+E08B",
+          "name": "Rhyven",
+          "latin_reference": "",
+          "pronunciation": "rhyven",
+          "function": "inherit"
+        },
+        {
+          "id": "NX-C19",
+          "glyph": "",
+          "codepoint": "U+E08C",
+          "name": "Shezor",
+          "latin_reference": "",
+          "pronunciation": "shezor",
+          "function": "construct"
+        },
+        {
+          "id": "NX-C20",
+          "glyph": "",
+          "codepoint": "U+E08D",
+          "name": "Theryn",
+          "latin_reference": "",
+          "pronunciation": "theryn",
+          "function": "delete"
+        },
+        {
+          "id": "NX-C21",
+          "glyph": "",
+          "codepoint": "U+E08E",
+          "name": "Uzhara",
+          "latin_reference": "",
+          "pronunciation": "uzhara",
+          "function": "try"
+        },
+        {
+          "id": "NX-C22",
+          "glyph": "",
+          "codepoint": "U+E08F",
+          "name": "Vhezon",
+          "latin_reference": "",
+          "pronunciation": "vhezon",
+          "function": "catch"
+        },
+        {
+          "id": "NX-C23",
+          "glyph": "",
+          "codepoint": "U+E090",
+          "name": "Woryn",
+          "latin_reference": "",
+          "pronunciation": "woryn",
+          "function": "data_operation"
+        },
+        {
+          "id": "NX-C24",
+          "glyph": "",
+          "codepoint": "U+E091",
+          "name": "Xhevar",
+          "latin_reference": "",
+          "pronunciation": "xhevar",
+          "function": "structure_declare"
+        },
+        {
+          "id": "NX-C25",
+          "glyph": "",
+          "codepoint": "U+E092",
+          "name": "Yhoran",
+          "latin_reference": "",
+          "pronunciation": "yhoran",
+          "function": "memory_access"
+        },
+        {
+          "id": "NX-C26",
+          "glyph": "",
+          "codepoint": "U+E093",
+          "name": "Zhevon",
+          "latin_reference": "",
+          "pronunciation": "zhevon",
+          "function": "input"
+        },
+        {
+          "id": "NX-C27",
+          "glyph": "",
+          "codepoint": "U+E094",
+          "name": "Avaron",
+          "latin_reference": "",
+          "pronunciation": "avaron",
+          "function": "output"
+        },
+        {
+          "id": "NX-C28",
+          "glyph": "",
+          "codepoint": "U+E095",
+          "name": "Bhyzel",
+          "latin_reference": "",
+          "pronunciation": "bhyzel",
+          "function": "task_schedule"
+        },
+        {
+          "id": "NX-C29",
+          "glyph": "",
+          "codepoint": "U+E096",
+          "name": "Czorin",
+          "latin_reference": "",
+          "pronunciation": "czorin",
+          "function": "async"
+        },
+        {
+          "id": "NX-C30",
+          "glyph": "",
+          "codepoint": "U+E097",
+          "name": "Dhyvon",
+          "latin_reference": "",
+          "pronunciation": "dhyvon",
+          "function": "synchronize"
+        }
+      ]
+    },
+    {
+      "id": "control",
+      "keys": [
+        {
+          "id": "NX-E01",
+          "glyph": "",
+          "codepoint": "U+E098",
+          "name": "Ezhara",
+          "latin_reference": "",
+          "pronunciation": "ezhara",
+          "function": "program_start"
+        },
+        {
+          "id": "NX-E02",
+          "glyph": "",
+          "codepoint": "U+E099",
+          "name": "Fhoran",
+          "latin_reference": "",
+          "pronunciation": "fhoran",
+          "function": "program_end"
+        },
+        {
+          "id": "NX-E03",
+          "glyph": "",
+          "codepoint": "U+E09A",
+          "name": "Ghyren",
+          "latin_reference": "",
+          "pronunciation": "ghyren",
+          "function": "pause"
+        },
+        {
+          "id": "NX-E04",
+          "glyph": "",
+          "codepoint": "U+E09B",
+          "name": "Havoran",
+          "latin_reference": "",
+          "pronunciation": "havoran",
+          "function": "resume"
+        },
+        {
+          "id": "NX-E05",
+          "glyph": "",
+          "codepoint": "U+E09C",
+          "name": "Iryzel",
+          "latin_reference": "",
+          "pronunciation": "iryzel",
+          "function": "stop"
+        },
+        {
+          "id": "NX-E06",
+          "glyph": "",
+          "codepoint": "U+E09D",
+          "name": "Jhekar",
+          "latin_reference": "",
+          "pronunciation": "jhekar",
+          "function": "repeat"
+        },
+        {
+          "id": "NX-E07",
+          "glyph": "",
+          "codepoint": "U+E09E",
+          "name": "Khoran",
+          "latin_reference": "",
+          "pronunciation": "khoran",
+          "function": "isolate"
+        },
+        {
+          "id": "NX-E08",
+          "glyph": "",
+          "codepoint": "U+E09F",
+          "name": "Lhezon",
+          "latin_reference": "",
+          "pronunciation": "lhezon",
+          "function": "process_call"
+        },
+        {
+          "id": "NX-E09",
+          "glyph": "",
+          "codepoint": "U+E0A0",
+          "name": "Mhyzel",
+          "latin_reference": "",
+          "pronunciation": "mhyzel",
+          "function": "return_control"
+        },
+        {
+          "id": "NX-E10",
+          "glyph": "",
+          "codepoint": "U+E0A1",
+          "name": "Nhoran",
+          "latin_reference": "",
+          "pronunciation": "nhoran",
+          "function": "status_check"
+        }
+      ]
+    }
+  ]
+}
