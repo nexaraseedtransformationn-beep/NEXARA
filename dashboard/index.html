@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b16">
+<meta name="description" content="NEXARA public development and security dashboard.">
+<title>NEXARA | Development Dashboard</title>
+<style>
+:root{--bg:#070b16;--panel:#101a2c;--cyan:#70edf0;--blue:#829cff;--white:#edf5ff;--muted:#9aabc3;--line:#9cc9e522;--green:#70e5b0;--gold:#f2cb80;--red:#ff8795}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#193b59,transparent 55%),var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+a{color:var(--cyan);text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;border-bottom:1px solid var(--line);background:#070b16eF}
+.logo{font-weight:900;font-size:22px;letter-spacing:5px;color:var(--cyan)}
+nav{display:flex;gap:18px;font-size:12px}
+main{max-width:1100px;margin:auto;padding:45px 22px}
+.eyebrow{color:var(--blue);font-size:11px;letter-spacing:4px}
+h1{font-size:clamp(34px,7vw,62px);margin:15px 0}
+h2{font-size:19px;letter-spacing:1px}
+.muted{color:var(--muted);line-height:1.8;font-size:13px}
+.panel{background:linear-gradient(145deg,#14243a,#0c1423);border:1px solid var(--line);border-radius:13px;padding:22px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:28px 0}
+.stat strong{display:block;font-size:30px;color:var(--cyan);margin:10px 0}
+.stat span{font-size:11px;color:var(--muted);letter-spacing:1px}
+.progress{height:9px;background:#25344b;border-radius:20px;overflow:hidden;margin:15px 0}
+.progress div{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:width .5s}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.item h3{font-size:15px;color:var(--cyan);letter-spacing:1px}
+.item p{font-size:13px;color:var(--muted);line-height:1.7}
+.tag{display:inline-block;border:1px solid #70edf055;border-radius:20px;padding:5px 9px;font-size:10px;color:var(--cyan)}
+.complete{color:var(--green);border-color:#70e5b055}
+.prototype{color:var(--blue);border-color:#829cff66}
+.planned{color:var(--gold);border-color:#f2cb8055}
+.security{border-top:1px solid var(--line);margin-top:15px;padding-top:12px;font-size:11px;color:var(--muted);line-height:1.7}
+.notice{margin-top:22px;padding:17px;border-left:3px solid var(--blue);background:#101a2c;color:var(--muted);font-size:12px;line-height:1.8}
+footer{text-align:center;padding:30px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+@media(max-width:650px){header{padding:15px 5%;align-items:flex-start;gap:12px}nav{gap:10px;flex-wrap:wrap;justify-content:flex-end}.stats{grid-template-columns:repeat(2,1fr)}main{padding:30px 16px}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="/">NEXARA</a>
+<nav>
+<a href="/">Home</a>
+<a href="/docs/">Docs</a>
+<a href="#components">Components</a>
+</nav>
+</header>
+<main>
+<div class="eyebrow">NST-01 · PUBLIC ENGINEERING MONITOR</div>
+<h1>Development Dashboard</h1>
+<p class="muted">A transparent view of NEXARA engineering milestones, implementation stages and security objectives.</p>
+
+<div class="panel">
+<div class="eyebrow">PROJECT MILESTONE TRACKER</div>
+<h2 id="progressTitle">Calculating verified milestones...</h2>
+<div class="progress"><div id="progressBar"></div></div>
+<p class="muted" id="progressText">This indicator counts only milestones explicitly marked complete in this dashboard. It is not a measurement of the entire ecosystem.</p>
+</div>
+
+<div class="stats">
+<div class="panel stat"><span>COMPLETED</span><strong id="completed">0</strong><span>Milestones</span></div>
+<div class="panel stat"><span>IN DEVELOPMENT</span><strong id="developing">0</strong><span>Milestones</span></div>
+<div class="panel stat"><span>PROTOTYPE</span><strong id="prototype">0</strong><span>Milestones</span></div>
+<div class="panel stat"><span>PLANNED</span><strong id="planned">0</strong><span>Milestones</span></div>
+</div>
+
+<h2 id="components">ENGINEERING COMPONENTS</h2>
+<div class="grid" id="items">
+<article class="item" data-status="complete">
+<span class="tag complete">COMPLETED</span>
+<h3>PUBLIC PORTAL</h3>
+<p>Official NEXARA project website is deployed on Cloudflare Pages.</p>
+<div class="security">SECURITY: HTTPS delivery provided by the hosting platform. Application security review remains separate.</div>
+</article>
+<article class="item" data-status="complete">
+<span class="tag complete">COMPLETED</span>
+<h3>DOCUMENTATION V1</h3>
+<p>Initial public technical documentation and roadmap are published.</p>
+<div class="security">SECURITY: Documentation is public. Technical claims require ongoing verification.</div>
+</article>
+<article class="item" data-status="developing">
+<span class="tag">IN DEVELOPMENT</span>
+<h3>NEXARA LANGUAGE CORE</h3>
+<p>Original glyphs, grammar, type system and native interpreter foundations.</p>
+<div class="security">SECURITY: Design principles established; comprehensive audit not completed.</div>
+</article>
+<article class="item" data-status="prototype">
+<span class="tag prototype">LOCAL PROTOTYPE</span>
+<h3>NEXARA LAYER 1</h3>
+<p>A minimal local development node exists. Consensus and public peer-to-peer network are not operational.</p>
+<div class="security">SECURITY: Not production-hardened. No public validator network.</div>
+</article>
+<article class="item" data-status="planned">
+<span class="tag planned">PLANNED</span>
+<h3>SECURITY ARCHITECTURE</h3>
+<p>Key protection, integrity verification, secure updates and critical-operation safeguards.</p>
+<div class="security">SECURITY: Objectives documented; implementation and independent audit pending.</div>
+</article>
+<article class="item" data-status="planned">
+<span class="tag planned">PLANNED</span>
+<h3>WALLET & EXPLORER</h3>
+<p>Future tools for network users, transactions and public chain inspection.</p>
+<div class="security">SECURITY: Not implemented. No production wallet available.</div>
+</article>
+<article class="item" data-status="planned">
+<span class="tag planned">LONG-TERM PLAN</span>
+<h3>OS & HARDWARE</h3>
+<p>Research into independent computing, operating systems and hardware.</p>
+<div class="security">SECURITY: Research direction only; no production implementation.</div>
+</article>
+</div>
+
+<div class="notice">
+<strong>Transparency notice:</strong> This dashboard is a manually maintained project snapshot, not a live telemetry system. Status changes must follow verified engineering work. NEXARA has not launched a production mainnet or public financial system.
+</div>
+</main>
+<footer>
+<div class="logo">NEXARA</div>
+Two Minds. One Journey. Infinite Possibilities.<br>
+Development Dashboard · NST-01 · 2026
+</footer>
+<script>
+const cards=[...document.querySelectorAll("[data-status]")];
+const count=status=>cards.filter(card=>card.dataset.status===status).length;
+const total=cards.length;
+const done=count("complete");
+const percent=Math.round(done/total*100);
+document.getElementById("completed").textContent=done;
+document.getElementById("developing").textContent=count("developing");
+document.getElementById("prototype").textContent=count("prototype");
+document.getElementById("planned").textContent=count("planned");
+document.getElementById("progressTitle").textContent=percent+"% of listed milestones completed";
+document.getElementById("progressBar").style.width=percent+"%";
+document.getElementById("progressText").textContent=done+" of "+total+" listed milestones are marked complete. This is not the overall completion percentage of NEXARA.";
+</script>
+</body>
+</html>
