@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b16">
+<meta name="description" content="NEXARA official technical documentation and development roadmap.">
+<title>NEXARA | Documentation</title>
+<style>
+:root{--bg:#070b16;--panel:#101a2c;--cyan:#70edf0;--blue:#829cff;--white:#edf5ff;--muted:#9aabc3;--line:#9cc9e522;--green:#70e5b0;--gold:#f2cb80}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif}
+a{color:var(--cyan);text-decoration:none}
+header{position:sticky;top:0;background:#070b16ee;border-bottom:1px solid var(--line);padding:18px 7%;display:flex;justify-content:space-between;align-items:center;z-index:2}
+.logo{font-weight:900;letter-spacing:5px;font-size:21px}
+header nav{display:flex;gap:20px;font-size:12px}
+main{max-width:1100px;margin:auto;padding:55px 22px}
+.hero{padding:35px 0 55px}
+.eyebrow{color:var(--blue);letter-spacing:4px;font-size:11px}
+h1{font-size:clamp(36px,8vw,64px);margin:18px 0}
+h2{font-size:23px;color:var(--cyan);margin-top:0}
+h3{font-size:16px;color:var(--white)}
+p,li{color:var(--muted);line-height:1.85;font-size:14px}
+.layout{display:grid;grid-template-columns:230px 1fr;gap:28px}
+aside{position:sticky;top:85px;align-self:start;background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:12px}
+aside a{display:block;padding:9px 0;font-size:13px}
+section{background:var(--panel);border:1px solid var(--line);padding:25px;border-radius:12px;margin-bottom:17px}
+.tag{display:inline-block;border:1px solid #70e5b055;color:var(--green);border-radius:30px;padding:5px 9px;font-size:10px}
+.proposed{color:var(--gold);border-color:#f2cb8055}
+.notice{border-left:3px solid var(--blue);padding:13px 17px;background:#17243a;color:var(--muted);font-size:13px;line-height:1.8}
+footer{text-align:center;border-top:1px solid var(--line);padding:30px;color:var(--muted);font-size:12px}
+@media(max-width:700px){.layout{grid-template-columns:1fr}aside{position:static}header{padding:15px 5%}header nav{gap:12px}}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="/">NEXARA</a>
+<nav><a href="/">Home</a><a href="#architecture">Architecture</a><a href="#roadmap">Roadmap</a></nav>
+</header>
+<main>
+<div class="hero">
+<div class="eyebrow">NST-01 · OFFICIAL DOCUMENTATION · V1</div>
+<h1>Knowledge. Architecture. Evolution.</h1>
+<p>Technical foundations and documented development direction of the NEXARA independent technology ecosystem.</p>
+</div>
+<div class="layout">
+<aside>
+<strong>DOCUMENT INDEX</strong>
+<a href="#overview">01 · Overview</a>
+<a href="#architecture">02 · Architecture</a>
+<a href="#language">03 · Language Core</a>
+<a href="#blockchain">04 · Layer 1</a>
+<a href="#security">05 · Security</a>
+<a href="#roadmap">06 · Roadmap</a>
+<a href="#status">07 · Status & Governance</a>
+</aside>
+<div>
+<section id="overview">
+<h2>01 / Project Overview</h2>
+<p>NEXARA is a long-term independent technology initiative. Its vision includes original language engineering, computational infrastructure, decentralized networking, applications and future computing research.</p>
+<p><strong>Project identity:</strong> NST-01</p>
+<p><strong>Guiding motto:</strong> Two Minds. One Journey. Infinite Possibilities.</p>
+</section>
+<section id="architecture">
+<h2>02 / Ecosystem Architecture</h2>
+<ul>
+<li><strong>Language Layer:</strong> glyphs, grammar, type system, compiler, virtual machine and runtime.</li>
+<li><strong>Protocol Layer:</strong> blockchain protocol, transaction rules and network architecture.</li>
+<li><strong>Security Layer:</strong> identity, key protection, integrity verification and secure updates.</li>
+<li><strong>Application Layer:</strong> future wallet, explorer, developer tools and applications.</li>
+<li><strong>Computing Frontier:</strong> long-term operating-system and hardware research.</li>
+</ul>
+</section>
+<section id="language">
+<h2>03 / NEXARA Language Core</h2>
+<span class="tag">IN DEVELOPMENT</span>
+<p>The language project is designed around its own writing system and native execution foundations.</p>
+<ul>
+<li>Original glyph inventory and character identities.</li>
+<li>Defined grammar and native interpreter foundations.</li>
+<li>Typed values, homogeneous lists and structured objects.</li>
+<li>Compiler, virtual machine and runtime remain part of the broader engineering roadmap.</li>
+</ul>
+<div class="notice">Design principle: the native core is intended to remain independent. Compatibility gateways for external languages are a separate planned layer.</div>
+</section>
+<section id="blockchain">
+<h2>04 / NEXARA Layer 1</h2>
+<span class="tag proposed">APPROVED DIRECTION · ENGINEERING INCOMPLETE</span>
+<p>The approved direction is a public permissionless Layer 1 network. Participation and independent verification are intended to follow published protocol rules.</p>
+<ul>
+<li>Protocol specification and transaction model: to be developed and validated.</li>
+<li>Local development node: minimal prototype exists.</li>
+<li>Consensus and peer-to-peer networking: not yet production-ready.</li>
+<li>Public testnet and mainnet: not launched.</li>
+</ul>
+<div class="notice">A local prototype is not equivalent to a functioning decentralized public blockchain. No live public validator network or production financial system is claimed.</div>
+</section>
+<section id="security">
+<h2>05 / Security Principles</h2>
+<span class="tag proposed">DESIGN OBJECTIVE</span>
+<p>Security is a foundational objective across the ecosystem, not a claim that every component has already been independently audited.</p>
+<ul>
+<li>Protected key handling and identity verification.</li>
+<li>Integrity checks and reproducible build objectives.</li>
+<li>Secure update design and protection against replay or unauthorized changes.</li>
+<li>Multi-signature controls for critical operations where appropriate.</li>
+<li>Security testing and independent review before production deployment.</li>
+</ul>
+</section>
+<section id="roadmap">
+<h2>06 / Roadmap</h2>
+<ul>
+<li><strong>Foundation:</strong> language, runtime, repository and public documentation.</li>
+<li><strong>Protocol:</strong> define and validate Layer 1 rules and security model.</li>
+<li><strong>Test Network:</strong> implement peer-to-peer communication and public testing.</li>
+<li><strong>Ecosystem:</strong> wallet, explorer and developer infrastructure.</li>
+<li><strong>Frontier:</strong> applications, operating systems and hardware research.</li>
+</ul>
+</section>
+<section id="status">
+<h2>07 / Status & Governance</h2>
+<p>Technical decisions are tracked by maturity rather than presented as completed features.</p>
+<ul>
+<li><strong>Approved:</strong> explicitly accepted project direction or design decision.</li>
+<li><strong>Proposed:</strong> a candidate design that still requires validation or approval.</li>
+<li><strong>Undecided:</strong> an open question without a final decision.</li>
+</ul>
+<p>Project progress should be updated only when supported by verifiable engineering results.</p>
+</section>
+</div>
+</div>
+</main>
+<footer>
+<div class="logo">NEXARA</div>
+Two Minds. One Journey. Infinite Possibilities.<br>
+Official Documentation · NST-01 · 2026
+</footer>
+</body>
+</html>
